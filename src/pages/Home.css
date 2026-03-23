@@ -1,0 +1,125 @@
+.home {
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+}
+
+.home-welcome {
+  margin-bottom: var(--space-xl);
+  animation: fadeInUp 0.4s ease;
+}
+
+.home-welcome h1 {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--text-2xl);
+  margin-bottom: var(--space-xs);
+}
+
+.home-welcome-icon {
+  color: var(--color-primary);
+}
+
+.home-welcome p {
+  color: var(--text-secondary);
+}
+
+.home-tabs {
+  display: flex;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-lg);
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: var(--space-sm);
+}
+
+.home-tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  font-size: var(--text-sm);
+  font-weight: var(--weight-medium);
+  color: var(--text-tertiary);
+  transition: all var(--transition-fast);
+}
+
+.home-tab:hover {
+  color: var(--text-secondary);
+  background: var(--bg-surface);
+}
+
+.home-tab-active {
+  color: var(--color-primary);
+  background: rgba(124, 92, 252, 0.1);
+}
+
+.home-feed {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+  margin-bottom: var(--space-xl);
+}
+
+.home-post-card {
+  overflow: hidden;
+  padding: 0;
+}
+
+.home-post-placeholder {
+  height: 200px;
+  background: linear-gradient(135deg, var(--bg-tertiary), var(--bg-secondary));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-sm);
+  color: var(--text-tertiary);
+  font-size: var(--text-sm);
+}
+
+.home-post-info {
+  padding: var(--space-md) var(--space-lg);
+}
+
+.home-post-info h3 {
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-sm);
+}
+
+.home-post-meta {
+  display: flex;
+  gap: var(--space-md);
+  font-size: var(--text-sm);
+  color: var(--text-tertiary);
+}
+
+.home-post-author {
+  color: var(--color-primary-light);
+  font-weight: var(--weight-medium);
+}
+
+.home-post-category {
+  padding: 2px 10px;
+  background: var(--bg-surface);
+  border-radius: var(--radius-full);
+  font-size: var(--text-xs);
+}
+
+.home-coming-soon {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-md);
+  color: var(--text-secondary);
+  border: 1px dashed var(--border-default);
+  background: transparent;
+}
+
+.home-coming-soon strong {
+  color: var(--text-primary);
+}
+
+.home-coming-soon p {
+  font-size: var(--text-sm);
+  margin-top: 2px;
+}

@@ -1,0 +1,19 @@
+.app-layout {
+  min-height: 100vh;
+}
+
+.app-main {
+  margin-left: var(--sidebar-width);
+  margin-top: var(--topnav-height);
+  padding: var(--space-xl);
+  min-height: calc(100vh - var(--topnav-height));
+  animation: fadeIn 0.3s ease;
+}
+
+@media (max-width: 768px) {
+  .app-main {
+    margin-left: 0;
+    padding: var(--space-md);
+    padding-bottom: calc(var(--mobile-nav-height) + var(--space-md));
+  }
+}
