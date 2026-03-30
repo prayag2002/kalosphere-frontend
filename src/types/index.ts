@@ -24,29 +24,25 @@ export interface RegisterResponse {
 }
 
 export interface Profile {
-  id: string;
   user_id: string;
-  display_name: string;
-  bio: string;
+  username: string;
+  bio: string | null;
   avatar_url: string | null;
-  location: string;
-  website: string;
   created_at: string;
   updated_at: string;
 }
 
 export interface ProfileUpdate {
-  display_name?: string;
+  username?: string;
   bio?: string;
-  location?: string;
-  website?: string;
 }
 
 export interface UserPreferences {
-  theme: 'dark' | 'light';
+  theme: 'dark' | 'light' | 'system';
   email_notifications: boolean;
   push_notifications: boolean;
-  content_language: string;
+  show_online_status: boolean;
+  allow_messages_from: 'everyone' | 'followers' | 'none';
 }
 
 export interface ApiError {

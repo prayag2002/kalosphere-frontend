@@ -40,12 +40,15 @@ export default function Settings() {
   };
 
   const handleDeactivate = async () => {
+    const password = window.prompt('Enter your password to confirm account deactivation:');
+    if (!password) return;
     if (!window.confirm('Are you sure? This will deactivate your account.')) return;
     try {
+      await authApi.deactivateAccount(password);
       await logout();
       toast.success('Account deactivated.');
     } catch {
-      toast.error('Something went wrong.');
+      toast.error('Failed to deactivate. Check your password.');
     }
   };
 

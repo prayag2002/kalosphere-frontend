@@ -12,7 +12,7 @@ export const profileApi = {
 
   uploadAvatar(file: File) {
     const formData = new FormData();
-    formData.append('avatar', file);
+    formData.append('file', file);
     return profileClient.put<Profile>('/profiles/me/avatar', formData, {
       headers: { 'Content-Type': 'multipart/form-data' },
     });

@@ -41,4 +41,8 @@ export const authApi = {
   getProfile() {
     return authClient.get('/profile/');
   },
+
+  deactivateAccount(password: string) {
+    return authClient.post('/deactivate-account/', { password, confirm_deactivation: true });
+  },
 };
